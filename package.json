@@ -1,0 +1,28 @@
+{
+  "name": "np-llms-txt-generator",
+  "version": "1.0.0",
+  "description": "Бесплатный генератор файла llms.txt по спецификации. Заполните название, описание и разделы со ссылками, скопируйте или скачайте готовый файл. С честной оговоркой о реальной пользе.",
+  "keywords": [
+    "nepolyakov",
+    "marketing",
+    "seo",
+    "tools",
+    "llms",
+    "txt",
+    "generator"
+  ],
+  "homepage": "https://nepolyakov.ru/tools/llms-txt-generator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/s45k3/np-llms-txt-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/s45k3/np-llms-txt-generator/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Nikolai Polyakov",
+    "url": "https://nepolyakov.ru"
+  },
+  "private": false
+}
